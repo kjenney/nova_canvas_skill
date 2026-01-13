@@ -1,0 +1,81 @@
+{
+  "aws": {
+    "region": "us-east-1",
+    "model_id": "amazon.nova-canvas-v1:0"
+  },
+  "brand": {
+    "default_style": "PHOTOREALISM",
+    "default_quality": "standard",
+    "default_dimensions": {
+      "width": 1024,
+      "height": 1024
+    },
+    "style_guide": {
+      "description": "Configure your brand's visual identity",
+      "color_palette": [],
+      "preferred_styles": ["PHOTOREALISM"],
+      "prompt_prefix": "",
+      "prompt_suffix": ""
+    }
+  },
+  "available_styles": {
+    "3D_ANIMATED_FAMILY_FILM": {
+      "description": "3D animated family film style, similar to Pixar/Disney animations",
+      "use_cases": ["Character designs", "Playful product visualization", "Children's content"]
+    },
+    "DESIGN_SKETCH": {
+      "description": "Hand-drawn design sketch style with visible lines and annotations",
+      "use_cases": ["Architectural concepts", "Product mockups", "Technical illustrations"]
+    },
+    "FLAT_VECTOR_ILLUSTRATION": {
+      "description": "Clean, modern flat vector illustration style",
+      "use_cases": ["Icons", "Infographics", "Web design", "Brand assets"]
+    },
+    "GRAPHIC_NOVEL_ILLUSTRATION": {
+      "description": "Comic book/graphic novel style with bold lines and dramatic shading",
+      "use_cases": ["Storytelling", "Marketing campaigns", "Editorial content"]
+    },
+    "MAXIMALISM": {
+      "description": "Bold, vibrant maximalist style with rich details and patterns",
+      "use_cases": ["Eye-catching marketing", "Fashion", "Luxury brands"]
+    },
+    "MIDCENTURY_RETRO": {
+      "description": "Mid-century modern retro style from the 1950s-60s era",
+      "use_cases": ["Vintage branding", "Nostalgic campaigns", "Retro products"]
+    },
+    "PHOTOREALISM": {
+      "description": "Realistic photographic style with natural lighting and details",
+      "use_cases": ["Product photography", "Professional content", "Realistic scenes"]
+    },
+    "SOFT_DIGITAL_PAINTING": {
+      "description": "Soft, artistic digital painting with painterly brushstrokes",
+      "use_cases": ["Artistic content", "Emotional storytelling", "Premium branding"]
+    }
+  },
+  "presets": {
+    "social_media": {
+      "width": 1080,
+      "height": 1080,
+      "quality": "standard",
+      "description": "Square format for Instagram, Facebook posts"
+    },
+    "story": {
+      "width": 1080,
+      "height": 1920,
+      "quality": "standard",
+      "description": "Vertical format for Instagram/Facebook Stories"
+    },
+    "banner": {
+      "width": 1920,
+      "height": 1080,
+      "quality": "standard",
+      "description": "Landscape format for website banners, YouTube thumbnails"
+    },
+    "portrait": {
+      "width": 1024,
+      "height": 1536,
+      "quality": "standard",
+      "description": "Portrait format for posters, print materials"
+    }
+  }
+}

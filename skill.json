@@ -1,0 +1,20 @@
+{
+  "name": "nova-canvas",
+  "version": "1.0.0",
+  "description": "Generate brand-consistent images using Amazon Nova Canvas",
+  "author": "Your Name",
+  "entrypoint": "prompt.md",
+  "config": {
+    "model": "sonnet",
+    "requires_approval": false
+  },
+  "dependencies": {
+    "python": ">=3.8",
+    "packages": ["boto3"]
+  },
+  "files": [
+    "prompt.md",
+    "generate_image.py",
+    "brand_config.json"
+  ]
+}
